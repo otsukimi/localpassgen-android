@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PasswordGenerator" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#1D4ED8</item>
+        <item name="android:navigationBarColor">#F9FAFB</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
